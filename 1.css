@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+
+
+}
+.parent{
+    padding: 40px;
+    background-color: #EFF4FB;
+    border-radius: 20px;
+}
+.parent h2{
+    margin-bottom: 15px;
+}
+.rapper{
+    border: 2px dashed #AABDD9;
+    padding: 15px;
+    background-color: #AABDD933;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.item{
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #E4E4E4;
+    border-radius: 10px;
+
+}
+.draggable{
+    opacity: .25;
+}
+.item:hover { cursor: pointer; }
